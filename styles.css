@@ -368,3 +368,9 @@ body.dots::before { bottom: auto; height: 820px; }
   .nav__links .lang a { padding: 3px 7px; font-size: 11px; }
 }
 @media (max-width: 380px) { .nav__brand { display: none; } .nav__inner { justify-content: flex-end; } }
+
+/* Interactive dot grid canvas */
+.dot-layer { position: absolute; top: 0; left: 0; right: 0; z-index: -1; pointer-events: none; }
+body.dots { position: static; }
+.dot-canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1; display: block; }
+.has-dot-canvas::before, body.dots:has(.dot-layer)::before { display: none; }
