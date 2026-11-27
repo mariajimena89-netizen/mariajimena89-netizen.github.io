@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giving vendors control over their menus · Jime Eguiazú</title>
+  <meta name="description" content="Designing a self-service catalog management experience for Monchis that balances vendor autonomy, usability, and technical feasibility.">
+  <meta property="og:image" content="img/monchis-cover.webp">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✏️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html">✨Welcome to my portfolio✨</a>
+      <nav class="nav__links"><a href="index.html">Home</a><a href="about.html">About me</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cs-hero">
+      <div class="container split split--center">
+        <div class="reveal">
+          <h1>Giving vendors control over their menus</h1>
+          <p>Designing a self-service catalog management experience that balances vendor autonomy, usability, and technical feasibility.</p>
+        </div>
+        <div class="laptop reveal">
+          <div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-hero.webp" alt="Monchis Vendor Tool"></div></div>
+          <div class="laptop__base"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="reveal" style="max-width:520px">
+          <h2 class="eyebrow-title">✶ Overview</h2>
+          <p>Monchis needed to reduce vendors' dependence on the commercial team by enabling them to create and manage their own menus.</p>
+          <p>Working within tight timelines, limited resources, and an existing partially developed solution, I helped drive the initiative from solution exploration to final design, collaborating with Product, Business, Tech, and Research.</p>
+          <p>The result was a <strong>launch-ready self-service experience</strong>, shaped by technical constraints, usability findings, and strategic prioritization.</p>
+        </div>
+        <div class="grid-4 meta reveal" style="margin-top:48px">
+          <div><h4>Role</h4><p>Senior Product Designer</p></div>
+          <div><h4>Scope</h4><p>Discovery · UX/UI Design · AI-Assisted Design · Prototyping · Delivery</p></div>
+          <div><h4>Timeline</h4><p>January – August 2026</p></div>
+          <div><h4>Status</h4><p>Design &amp; development completed</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container split">
+        <div class="reveal">
+          <h2 class="eyebrow-title">✶ The challenge</h2>
+          <p>Vendors relied on the commercial team to create and manage their menus. The challenge was to give them greater autonomy without rebuilding the existing system.</p>
+          <p>The original solution had fragmented workflows, unclear dependencies, and inconsistent interactions, making catalog management difficult to understand.</p>
+          <p>With limited development capacity and tight deadlines, we needed to <strong>improve usability while preserving technical feasibility.</strong></p>
+        </div>
+        <div class="list-items reveal">
+          <span class="label-accent">The main problems</span>
+          <div><h4>Fragmented workflows</h4><p>Categories, products, groups, and extras were managed separately, despite their dependencies.</p></div>
+          <div><h4>Unclear interactions</h4><p>Confusing navigation, inconsistent components, and ambiguous actions increased friction.</p></div>
+          <div><h4>Technical constraints</h4><p>The solution needed to reuse existing development while minimizing additional effort.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tabs reveal" data-tabs>
+          <div class="tabs__wrap">
+            <div class="tabs__bar" role="tablist">
+              <button role="tab" aria-selected="true">Before</button>
+              <button role="tab" aria-selected="false">After</button>
+            </div>
+          </div>
+          <div class="tabs__stage">
+            <div role="tabpanel" class="laptop">
+              <div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-before.webp" alt="Before: original catalog management screen" loading="lazy"></div></div>
+              <div class="laptop__base"></div>
+            </div>
+            <div role="tabpanel" class="laptop" hidden>
+              <div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-after.webp" alt="After: redesigned catalog management screen" loading="lazy"></div></div>
+              <div class="laptop__base"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container split">
+        <div class="reveal">
+          <h2 class="eyebrow-title">✶ Discovery &amp; Solution Exploration</h2>
+          <p>Starting from an existing, partially developed solution, I analyzed the catalog management experience, reviewed user flows, and conducted competitive benchmarking.</p>
+          <p>Using <strong>Gemini</strong> and <strong>Figma Agents</strong>, I explored edge cases, reviewed UI components, and identified potentially missing scenarios in the PRDs.</p>
+          <p>I developed <strong>three design approaches</strong> and used <strong>Google AI Studio</strong> to demonstrate their flows, helping stakeholders evaluate the alternatives.</p>
+          <p>Together with Product, Business, and Tech, we selected the approach that best balanced vendor autonomy, usability, and technical feasibility.</p>
+          <p class="callout"><strong>➤ The decision: Improve the vendor experience without rebuilding the system, prioritizing the most valuable changes within the project's constraints.</strong></p>
+        </div>
+        <div class="list-items reveal">
+          <div><h4>01. Basic Flow — Existing structure</h4><p>Preserved the separate creation flows for categories, products, groups, and extras. This minimized changes to existing development but maintained dependencies between sections and navigation friction.</p><p><strong>Why not selected: Limited improvement to the core UX problem.</strong></p></div>
+          <div class="card" style="border:1px solid var(--accent)"><h4 class="accent">02. Balanced flow — Selected</h4><p>Refined the creation and management experience through clearer forms, product previews, and more contextual interactions, while preserving the existing platform structure.</p><p><strong>Why selected: Meaningful UX improvements with manageable technical effort.</strong></p></div>
+          <div><h4>03. Ideal Flow — Broader redesign</h4><p>Explored a more integrated experience, with opportunities to connect related tasks and reduce navigation between dependent flows.</p><p>Why not selected: Greater implementation effort and technical impact.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <h2 class="eyebrow-title">✶ The Designed Experience</h2>
+          <p><strong>From complex flows to an interactive experience</strong></p>
+          <p>I designed clearer workflows for creating and managing categories, products, extras, and groups, focusing on consistency, contextual guidance, and intuitive interactions.</p>
+          <p><strong>01 — Categories &amp; Products</strong><br>Simplified menu creation and management through clearer forms, validation states, and contextual information.</p>
+          <p><strong>02 — Extras &amp; Groups</strong><br>Structured the creation and configuration of additional options and their relationship with products.</p>
+          <p><strong>03 — AI-Powered Prototyping</strong><br>Built the interactive testing prototype using Figma Make, accelerating the transition from design concepts to a testable experience while maintaining control over UX decisions and interactions.</p>
+        </div>
+        <div class="video reveal">
+          <iframe src="https://www.youtube-nocookie.com/embed/uG3H0C2r7bI" title="Monchis prototype walkthrough" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--tight carousel reveal" data-carousel>
+      <div class="carousel__track">
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g00.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g01.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g02.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g03.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g04.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g05.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g06.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g07.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g08.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g09.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g10.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g11.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g12.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g13.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-g14.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div>
+      </div>
+      <div class="carousel__nav"><button data-prev aria-label="Previous">←</button><span class="carousel__count"></span><button data-next aria-label="Next">→</button></div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="split">
+          <h2 class="eyebrow-title reveal">✶ Testing &amp; Prioritization</h2>
+          <div class="reveal">
+            <p><strong>Turning vendor feedback into launch priorities</strong></p>
+            <p>The Research team conducted usability testing with <strong>6 vendors</strong>, while I participated as an observer to understand their feedback firsthand.</p>
+            <p>Testing revealed friction in workflow dependencies, unclear actions, and the need for additional guidance. I translated these findings into targeted design improvements to make catalog management clearer, safer, and more autonomous. The remaining opportunities were deferred for future iterations.</p>
+          </div>
+        </div>
+        <div style="margin-top:40px">
+          <div class="ps-head"><span>PROBLEM</span><span>SOLUTION</span></div>
+          <div class="ps-row reveal">
+            <div class="card"><h4>❌ Disconnected workflows ➔</h4><p>Vendors struggled with dependencies between products, groups, and extras.</p></div>
+            <div class="card"><h4>💡 Contextual navigation</h4><p>Clearer connections between related tasks and improved guidance.</p></div>
+          </div>
+          <div class="ps-row reveal">
+            <div class="card"><h4>❌ Unclear actions ➔</h4><p>Save actions and incomplete tasks created uncertainty.</p></div>
+            <div class="card"><h4>💡 Safer interactions</h4><p>Refined CTAs, warnings, and feedback to prevent errors.</p></div>
+          </div>
+          <div class="ps-row reveal">
+            <div class="card"><h4>❌ Limited guidance ➔</h4><p>Vendors needed support to complete unfamiliar tasks.</p></div>
+            <div class="card"><h4>💡 Self-service onboarding</h4><p>A help guide with FAQs and video tutorials, created using Google AI Studio.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <h2 class="eyebrow-title">✶ From 13 opportunities to 8 launch priorities</h2>
+          <p>Usability findings led to <strong>13 improvement opportunities</strong>. Together with Product, Business, and Tech, we evaluated them using an <strong>Impact/Effort Matrix</strong>, balancing user impact, business priorities, technical feasibility, and delivery effort.</p>
+          <p>We selected <strong>8 improvements for Go Live</strong>, focusing on the changes that would reduce critical friction and strengthen vendor autonomy within the available timeline and resources. The remaining opportunities were deferred for future iterations.</p>
+          <div class="grid-2" style="gap:20px;margin-top:28px">
+            <div class="card"><div class="stat">13</div><p>Improvement opportunities identified / Based on usability findings</p></div>
+            <div class="card"><div class="stat">8</div><p>Critical improvements prioritized for Go Live / Selected through cross-functional evaluation</p></div>
+          </div>
+        </div>
+        <div class="reveal">
+          <span class="label-accent">8 improvements prioritized for launch</span>
+          <ul class="ul-clean">
+            <li><strong>Smarter item ordering</strong> — Make recently created items easier to find.</li>
+            <li><strong>In-app onboarding guide</strong> — Support vendors through unfamiliar tasks.</li>
+            <li><strong>Clearer scheduling</strong> — Clarify category visibility and scheduling settings.</li>
+            <li><strong>Branch management clarity</strong> — Differentiate franchise and branch-level controls.</li>
+            <li><strong>Improved navigation</strong> — Clarify the relationship between groups and extras.</li>
+            <li><strong>Contextual links</strong> — Connect related tasks across sections.</li>
+            <li><strong>Safer product creation</strong> — Improve save actions and unsaved-change warnings.</li>
+            <li><strong>Feature discoverability</strong> — Make new functionality easier to identify through labels and guidance.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--tight carousel reveal" data-carousel>
+      <div class="carousel__track">
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-l1.webp" alt="Create category screen" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view is-scroll"><img src="img/monchis-l2.webp" alt="Onboarding guide with tutorials (scroll to see more)" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-l3.webp" alt="Product data entry screen" loading="lazy"></div></div><div class="laptop__base"></div></div>
+        <div class="carousel__slide laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/monchis-l4.webp" alt="Product data entry screen with warning" loading="lazy"></div></div><div class="laptop__base"></div></div>
+      </div>
+      <div class="carousel__nav"><button data-prev aria-label="Previous">←</button><span class="carousel__count"></span><button data-next aria-label="Next">→</button></div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container split">
+        <div class="reveal">
+          <h2 class="eyebrow-title">✶ AI-Assisted, Human-Led Design</h2>
+          <p>AI supported exploration, stakeholder communication, requirement analysis, prototyping, and onboarding throughout the project.</p>
+          <p class="callout"><strong><em>AI accelerated exploration, communication, and execution. UX decisions, validation, and prioritization remained driven by my expertise and cross-functional collaboration.</em></strong></p>
+        </div>
+        <div class="grid-2 reveal" style="gap:20px">
+          <div class="card"><h4>🤖 Gemini</h4><p>Edge-case exploration, flow validation, and UI feedback.</p></div>
+          <div class="card"><h4>🎨 Google AI Studio</h4><p>Interactive flow demonstrations for stakeholders and an onboarding landing page with FAQs and video tutorials.</p></div>
+          <div class="card"><h4>⚒️ Figma Agents</h4><p>PRD analysis, requirement review, and missing scenario identification.</p></div>
+          <div class="card"><h4>✏️ Figma Make</h4><p>Interactive prototyping for usability testing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <h2 class="eyebrow-title">Conclusions</h2>
+          <p><strong>A feasible solution, ready for the next stage</strong></p>
+          <p>The project concluded with a redesigned catalog management experience, finalized use cases, and completed design and development work.</p>
+          <p>We incorporated critical usability improvements while balancing user needs, business priorities, and technical feasibility.</p>
+        </div>
+        <div class="list-items reveal">
+          <div><h4 class="accent">Design requires trade-offs.</h4><p>The strongest solution balances user value with implementation constraints.</p></div>
+          <div><h4 class="accent">Research drives prioritization</h4><p>User feedback helped us focus on the improvements that mattered most before launch.</p></div>
+          <div><h4 class="accent">AI supports better design decisions</h4><p>AI tools accelerated exploration, requirement analysis, prototyping, and onboarding resources, while human judgment remained essential to evaluating ideas, prioritizing changes, and delivering the experience.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <h2 class="eyebrow-title reveal" style="text-align:center;margin-bottom:32px">Read more of my case studies</h2>
+        <div class="related">
+          <a class="rcard reveal" href="inmuebles24.html">
+            <div class="pcard__media"><div class="cover-combo"><div class="laptop"><div class="laptop__screen"><div class="laptop__view"><img src="img/inm-cover-desktop.webp" alt="" loading="lazy"></div></div><div class="laptop__base"></div></div><div class="phone phone--island"><img src="img/inm-cover-mobile.webp" alt="" loading="lazy"></div></div></div>
+            <h4>Simplifying property publishing in Mexico</h4>
+            <p>Redesigning a business-critical publishing experience for Inmuebles24, reducing friction across desktop and mobile through data-driven product decisions.</p>
+          </a>
+          <a class="rcard reveal" href="gato.html">
+            <div class="pcard__media"><div class="cover-phones"><div class="cover-phones__grid"><div class="cover-phones__col"><div class="phone phone--island"><img src="img/gato-cover4.webp" alt="" loading="lazy"></div><div class="phone phone--island"><img src="img/gato-cover3.webp" alt="" loading="lazy"></div></div><div class="cover-phones__col"><div class="phone phone--island"><img src="img/gato-cover1.webp" alt="" loading="lazy"></div><div class="phone phone--island"><img src="img/gato-cover2.webp" alt="" loading="lazy"></div></div></div></div></div>
+            <h4>Making game discovery easier on mobile</h4>
+            <p>Rethinking GATO's mobile experience to help players discover and explore games through clearer navigation, better content hierarchy, and intuitive interactions.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer dots dots--footer">
+    <div class="container">
+      <h2>Let´s connect!</h2>
+      <p>Have something in mind? Let's chat:</p>
+      <p>💌 <a href="mailto:mariajimena89@gmail.com">Say hi via email</a></p>
+      <p>↔️ <a href="https://www.linkedin.com/in/maria-jimena-eguiaz%C3%BA/" target="_blank" rel="noopener">Find me on LinkedIn</a></p>
+      <div class="footer__line">© <span data-year>2026</span> Maria Jimena Eguiazú</div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">↑</button>
+  <script src="main.js"></script>
+</body>
+</html>
